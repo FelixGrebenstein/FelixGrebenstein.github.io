@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.fgr.todoapp",
+      "sha256_cert_fingerprints": [
+        "6E:2B:AC:2C:10:A9:3D:55:CB:EC:2E:AF:FD:DD:E4:FE:34:A8:D2:E5:5C:67:D8:62:94:0A:FE:03:2F:73:04:27"
+      ]
+    }
+  }
+]

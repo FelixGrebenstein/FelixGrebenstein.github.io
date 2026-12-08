@@ -68,6 +68,16 @@ address { font-style: normal; }
 a { color: var(--accent); text-underline-offset: .15em; }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
+.button {
+  display: inline-block;
+  padding: .75rem 1.5rem;
+  border-radius: 2rem;
+  background: var(--accent);
+  color: var(--bg);
+  font-weight: 600;
+  text-decoration: none;
+}
+
 .date { color: var(--muted); margin-bottom: 1.5rem; }
 
 .summary {
