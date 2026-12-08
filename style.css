@@ -86,6 +86,28 @@ tbody th { width: 38%; font-weight: 600; }
 .intro img { width: 5.5rem; height: 5.5rem; flex: none; }
 .intro p { margin: 0; color: var(--muted); font-size: 1.1875rem; line-height: 1.45; }
 
+.apps { margin-top: 1.5rem; padding: 0; list-style: none; }
+
+.apps li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.apps li:hover { border-color: var(--accent); }
+.apps img { flex: none; }
+.apps h2 { margin: 0; }
+.apps p { margin: 0; color: var(--muted); }
+
+/* Makes the whole card clickable */
+.apps a::after { content: ""; position: absolute; inset: 0; border-radius: 1rem; }
+
 footer {
   border-top: 1px solid var(--line);
   padding-top: 1.25rem;
