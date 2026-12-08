@@ -1,0 +1,95 @@
+/* Colours are the app's own, from ui/theme/Theme.kt */
+:root {
+  color-scheme: light dark;
+  --bg: #edf2f6;
+  --surface: #fafcfe;
+  --text: #141d24;
+  --muted: #4f606e;
+  --line: #c5d2dc;
+  --accent: #00668c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d2225;
+    --surface: #222f37;
+    --text: #e6edf2;
+    --muted: #b4c9d7;
+    --line: #364e5c;
+    --accent: #76d1fe;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
+}
+
+header, main, footer {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+
+.home {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.home img { display: block; }
+
+main { padding-top: 1rem; padding-bottom: 3rem; }
+
+h1 { margin: 0 0 .5rem; font-size: clamp(1.75rem, 6vw, 2.25rem); line-height: 1.2; text-wrap: balance; }
+h2 { margin: 2.5rem 0 .5rem; font-size: 1.25rem; line-height: 1.3; text-wrap: balance; }
+p, ul, address { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .5rem; }
+address { font-style: normal; }
+
+a { color: var(--accent); text-underline-offset: .15em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.date { color: var(--muted); margin-bottom: 1.5rem; }
+
+.summary {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  padding: 1rem 1.25rem;
+}
+
+table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+th, td { padding: .625rem .75rem .625rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+thead th { color: var(--muted); font-size: .9375rem; font-weight: 600; }
+tbody th { width: 38%; font-weight: 600; }
+
+.intro { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1.5rem; }
+.intro img { width: 5.5rem; height: 5.5rem; flex: none; }
+.intro p { margin: 0; color: var(--muted); font-size: 1.1875rem; line-height: 1.45; }
+
+footer {
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+  padding-bottom: 2.5rem;
+  color: var(--muted);
+  font-size: .9375rem;
+}
