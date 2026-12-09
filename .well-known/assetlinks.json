@@ -5,7 +5,10 @@
       "namespace": "android_app",
       "package_name": "com.fgr.todoapp",
       "sha256_cert_fingerprints": [
-        "6E:2B:AC:2C:10:A9:3D:55:CB:EC:2E:AF:FD:DD:E4:FE:34:A8:D2:E5:5C:67:D8:62:94:0A:FE:03:2F:73:04:27"
+        "6E:2B:AC:2C:10:A9:3D:55:CB:EC:2E:AF:FD:DD:E4:FE:34:A8:D2:E5:5C:67:D8:62:94:0A:FE:03:2F:73:04:27",
+        "17:25:1E:42:57:DD:B8:31:7C:16:D3:13:A7:85:29:A9:8A:45:A9:68:C8:59:2B:87:C4:39:8B:35:FD:D7:E3:5F",
+        "6A:E6:D2:4D:34:CE:91:C3:B3:34:9E:AD:CE:79:4F:F4:FF:43:C3:7C:4D:05:97:5E:61:24:0E:D1:3A:C6:4B:D7",
+        "6B:E5:49:53:82:F9:A5:D6:B1:27:F4:7E:9E:7D:8A:86:91:4B:36:3A:9D:08:28:17:31:B1:8E:9C:44:39:1A:50"
       ]
     }
   }
