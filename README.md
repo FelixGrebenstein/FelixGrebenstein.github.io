@@ -4,11 +4,11 @@ Plain HTML, published with GitHub Pages at https://felixgrebenstein.github.io/
 
 The start page (`index.html`) lists all apps. To add one, copy the `<li>` block and give the app its own folder.
 
-## Swipe Streak: To-Do List
+## Full Circle: To-Do & Streaks
 
 https://felixgrebenstein.github.io/todo-app/
 
-That's the name on Google Play. On the phone, the app is called Swipe Streak To-Do. It was called Todo App at first, and the folder keeps that name so that the addresses stay the same.
+That's the name on Google Play; the German listing says Full Circle: To-Do-Liste. On the phone, the app is called Full Circle To-Do. It was called Todo App at first and Swipe Streak until December 2026, and the folder keeps the first name so that the addresses stay the same.
 
 The privacy policy exists in English (`todo-app/privacy/`) and German (`todo-app/datenschutz/`). Change both together, along with the date at the top.
 
