@@ -78,6 +78,9 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   text-decoration: none;
 }
 
+/* The highlighter extension's default colours */
+mark { background: gold; color: black; padding: 0 .15em; }
+
 .date { color: var(--muted); margin-bottom: 1.5rem; }
 
 .summary {
@@ -117,6 +120,8 @@ tbody th { width: 38%; font-weight: 600; }
 
 /* Makes the whole card clickable */
 .apps a::after { content: ""; position: absolute; inset: 0; border-radius: 1rem; }
+
+footer p { margin-bottom: .5rem; }
 
 footer {
   border-top: 1px solid var(--line);
