@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Where Text Highlighter Pen can't highlight</title>
+  <meta name="description" content="Why the Chrome extension Text Highlighter Pen can't highlight some pages, and what helps: reloading, PDFs, files on your computer, websites.">
+  <link rel="canonical" href="https://felixgrebenstein.de/highlighter-extension/help/">
+  <link rel="icon" href="../icon.png">
+  <link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<main>
+  <h1 style="margin-top: 2rem">Where it can't highlight</h1>
+  <p>On some pages, <a href="../">Text Highlighter Pen</a> can't highlight. Its icon is grey there, and its window says "Can't highlight on this page". These are the reasons, and what helps.</p>
+
+  <h2 id="reload">The page was open before you installed or updated the extension</h2>
+  <p>Reload the page: click "Reload the page" in the extension's window, or use Chrome's reload button. Chrome only starts the extension in pages that load after it was installed or updated, and it updates extensions by itself. Reloading removes the highlights on the page, because they aren't saved.</p>
+
+  <h2 id="chrome">Chrome's own pages and the Chrome Web Store</h2>
+  <p>Chrome doesn't let any extension work on its own pages. These include a new tab, the settings, the history, the Chrome Web Store, and the error pages Chrome shows itself, such as "This site can't be reached".</p>
+
+  <h2 id="pdf">PDFs</h2>
+  <p>Chrome shows PDFs in its own viewer, where extensions can't work. But the viewer has a highlighter of its own: click <strong>Draw</strong> in the bar above the PDF, choose the <strong>Highlighter</strong>, and drag it over the text.</p>
+
+  <h2 id="files">Files on your computer</h2>
+  <p>Pages saved on your computer, whose address starts with <code>file://</code>, need your permission first:</p>
+  <ol>
+    <li>Right-click the extension's icon and choose <strong>Manage extension</strong>. If the icon isn't in the toolbar, click the puzzle piece, then the three dots next to the extension.</li>
+    <li>Turn on <strong>Allow access to file URLs</strong>.</li>
+    <li>Reload the page.</li>
+  </ol>
+
+  <h2 id="websites">Websites</h2>
+  <p>It works on most websites. On these, it can't highlight:</p>
+  <ul>
+    <li><strong>Google Docs and Google Sheets.</strong> They draw their text as a picture, so there are no words on the page to highlight. A Google Doc that's published to the web, with an address ending in <code>/pub</code>, works.</li>
+  </ul>
+  <p>Text in pictures and videos can't be highlighted either. In editors, the pen does nothing, so that you can type there: press Alt (Option on a Mac) and click a word instead.</p>
+
+  <h2 id="report">Found a website where it doesn't work?</h2>
+  <p>Tell me its address: <a href="../../contact/">write to me</a>. I'll add it here, and fix it if I can.</p>
+</main>
+
+<footer>
+  <a href="../../">All apps</a> · <a href="../../contact/">Contact</a> · <a href="../privacy/">Privacy policy</a> · <a href="../datenschutz/" lang="de" hreflang="de">Datenschutzerklärung</a>
+</footer>
+</body>
+</html>

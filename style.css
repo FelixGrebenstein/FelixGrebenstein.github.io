@@ -60,8 +60,8 @@ main { padding-top: 1rem; padding-bottom: 3rem; }
 
 h1 { margin: 0 0 .5rem; font-size: clamp(1.75rem, 6vw, 2.25rem); line-height: 1.2; text-wrap: balance; }
 h2 { margin: 2.5rem 0 .5rem; font-size: 1.25rem; line-height: 1.3; text-wrap: balance; }
-p, ul, address { margin: 0 0 1rem; }
-ul { padding-left: 1.25rem; }
+p, ul, ol, address { margin: 0 0 1rem; }
+ul, ol { padding-left: 1.25rem; }
 li { margin-bottom: .5rem; }
 address { font-style: normal; }
 

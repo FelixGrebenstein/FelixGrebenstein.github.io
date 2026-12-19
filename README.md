@@ -22,9 +22,10 @@ Calendar entries made by the app link to `todo-app/task/` at the older address. 
 Up to version 2.1.0 it was called "1Click Text Highlighter & Marker".
 
 - Extension page: https://felixgrebenstein.de/highlighter-extension/
+- Help page, "Where it can't highlight": https://felixgrebenstein.de/highlighter-extension/help/. The extension's window links to it from version 2.2.2 on pages where it can't highlight, so the reasons and the list of websites can change here without a new version. Add websites that people report.
 - Privacy policy in English (`highlighter-extension/privacy/`) and German (`highlighter-extension/datenschutz/`). Change both together, along with the date at the top.
 
-The extension's Chrome Web Store listing links to these pages and to the contact page, so don't move them.
+The extension's Chrome Web Store listing links to these pages and to the contact page, and the extension itself links to the help page, so don't move them.
 
 Up to version 2.0.1, the extension asked one-click-marker-chrome.w3spaces.com for its mouse pointer picture. The policy still mentions that for people who haven't been updated yet. It can go from both languages once hardly anyone uses 2.0.1 any more.
 
