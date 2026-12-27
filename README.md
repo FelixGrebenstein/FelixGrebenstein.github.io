@@ -2,7 +2,7 @@
 
 Website for my apps, games and browser extensions, plain HTML, published with GitHub Pages at https://felixgrebenstein.de/
 
-The start page (`index.html`) lists them all. To add one, copy the `<li>` block, give it its own folder and add its privacy policy to the footer.
+The start page (`index.html`) lists them all. To add one, copy the `<li>` block, give it its own folder and add its privacy policy to the footer. Give its page the same `<header>` as the others: that is the home button, with the paper boat (`boat.svg`). The boat is also the icon of the start page in the browser tab, and the sign of the [developer page on Google Play](https://play.google.com/store/apps/dev?id=8531313132232461423).
 
 The same pages are also at https://felixgrebenstein.github.io/: a workflow copies this repo there after every push to `main` (see [The older address](#the-older-address)). Change the site only here.
 
