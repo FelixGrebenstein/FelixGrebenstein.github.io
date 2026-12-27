@@ -1,6 +1,6 @@
 # felixgrebenstein.de
 
-Website for my apps and browser extensions, plain HTML, published with GitHub Pages at https://felixgrebenstein.de/
+Website for my apps, games and browser extensions, plain HTML, published with GitHub Pages at https://felixgrebenstein.de/
 
 The start page (`index.html`) lists them all. To add one, copy the `<li>` block, give it its own folder and add its privacy policy to the footer.
 
@@ -28,6 +28,22 @@ Up to version 2.1.0 it was called "1Click Text Highlighter & Marker".
 The extension's Chrome Web Store listing links to these pages and to the contact page, and the extension itself links to the help page, so don't move them.
 
 Up to version 2.0.1, the extension asked one-click-marker-chrome.w3spaces.com for its mouse pointer picture. The policy still mentions that for people who haven't been updated yet. It can go from both languages once hardly anyone uses 2.0.1 any more.
+
+## Checkmouse
+
+- Game: https://felixgrebenstein.de/checkmouse/
+- Privacy policy in English and German: https://felixgrebenstein.de/checkmouse/privacy.html (`#en` and `#de`). Google Play gets this address too, so don't move it.
+
+The folder `checkmouse/` is the finished browser version of the game, built from a private repository. Don't change anything in it by hand, not even line endings (see `.gitattributes`): its `sw.js` checks every file and refuses changed ones. The policy is made by the build too, so change its text there.
+
+The game is not free to copy: this repository has no licence, and being able to see the files here gives nobody the right to use them elsewhere. The two fonts in the folder are the exception. They are changed versions of Lilita One and Nunito, under the SIL Open Font License.
+
+To replace it with a newer version:
+
+1. In the game's repository, run `./gradlew :web:jsBrowserDistribution` and its browser tests.
+2. Delete everything in `checkmouse/` here and copy the content of `web/build/dist/js/productionExecutable` into it.
+3. Before committing, and because this repository is public also before pushing any branch, make sure that the source code stays out: no `*.map` file, and no `sourceMappingURL` in `checkmouse.js`.
+4. Once it is online, open the page, switch the connection off and load it again. If it opens, everything is right.
 
 ## Contact
 

@@ -1,2 +1,4 @@
 * text=auto eol=lf
 *.png binary
+# A finished build: its sw.js checks every file, so Git must not change line endings there
+checkmouse/** -text
